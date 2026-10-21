@@ -7,6 +7,7 @@
 	import github_white from '#lib/assets/github-white.svg';
 	import git from '#lib/assets/git.svg';
 	import Metadata from '#lib/Metadata.svelte';
+	import { resolve } from '$app/paths';
 
 	let { data } = $props();
 </script>
@@ -18,7 +19,7 @@
 	<img src={favicon} alt="an orange circle with a smiling hexagon-shaped face" class="my-4 h-56" />
 	<p class="text-center">welcome to my corner of the internet!</p>
 
-	<a href="/projects/terrain" class="text-center link">
+	<a href={resolve('/projects/terrain')} class="text-center link">
 		<span class="font-bold">new:</span>
 		check out my webgpu procedural terrain generator!
 	</a>
@@ -30,6 +31,7 @@
 			subtitle: string
 		)}
 			<li>
+				<!-- eslint-disable svelte/no-navigation-without-resolve -- we resolve before giving to the <a> href -->
 				<a {href} class="group flex card-link items-center gap-4">
 					{#if Array.isArray(icon)}
 						<img src={icon[0].src} alt={icon[0].alt} class="hidden w-12 dark:block" />

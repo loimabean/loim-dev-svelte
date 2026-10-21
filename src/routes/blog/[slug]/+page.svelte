@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { formatDate } from 'date-fns';
 	import Metadata from '#lib/Metadata.svelte';
+	import { resolve } from '$app/paths';
 
 	let { data } = $props();
 </script>
@@ -8,7 +9,7 @@
 <Metadata title="{data.title} - liam's blog" description={data.description} />
 
 <main>
-	<a class="mb-4 block link" href="/blog">← back to blog</a>
+	<a class="mb-4 block link" href={resolve('/blog')}>← back to blog</a>
 
 	<article class="prose text-justify hyphens-auto prose-taupe dark:prose-invert">
 		<header class="mb-4">

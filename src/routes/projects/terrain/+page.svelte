@@ -2,6 +2,7 @@
 	import init from './terrain_gen.js';
 	import Metadata from '#lib/Metadata.svelte';
 	import { browser } from '$app/env';
+	import { resolve } from '$app/paths';
 
 	if (browser) {
 		init().then(() => {
@@ -20,7 +21,7 @@
 	<!-- TODO: fix breakage when user leaves and reenters page in SPA -->
 	<p role="note" class="mt-4 text-taupe-500 italic dark:text-taupe-400">
 		if the above area is blank, try
-		<a href="/projects/terrain" class="link" data-sveltekit-reload>reloading!</a>
+		<a href={resolve('/projects/terrain')} class="link" data-sveltekit-reload>reloading!</a>
 	</p>
 	<article>
 		<h1 class="mt-4 mb-4 text-4xl font-extrabold">terrain generator</h1>

@@ -8,6 +8,7 @@
 <main class="flex w-full max-w-4xl flex-col gap-4">
 	<div class="flex items-center justify-between">
 		<h1 class="text-4xl font-extrabold">resume</h1>
+		<!-- eslint-disable svelte/no-navigation-without-resolve -- this is a file, not a navigation -->
 		<a
 			href={resume}
 			download="liam-rust-resume.pdf"

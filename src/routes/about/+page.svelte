@@ -1,5 +1,6 @@
 <script lang="ts">
 	import Metadata from '#lib/Metadata.svelte';
+	import { resolve } from '$app/paths';
 
 	let { data } = $props();
 </script>
@@ -137,7 +138,8 @@
 		<h3>more…</h3>
 		<p>
 			it's so hard to condense everything about myself to this about section. more will probably be
-			added as time goes on! and i'm sure more will also be on my <a href="blog">blog!</a>
+			added as time goes on! and i'm sure more will also be on my <a href={resolve('blog')}>blog!</a
+			>
 		</p>
 		<h2>what is this website?</h2>
 		<p>
