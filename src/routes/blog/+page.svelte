@@ -15,7 +15,7 @@
 	<ul class="w-full space-y-4">
 		{#each data.posts as post (post.slug)}
 			<li>
-				<a href={resolve('blog/{post.slug}')} class="group inline-block card-link">
+				<a href={resolve(`blog/${post.slug}`)} class="group inline-block card-link">
 					<p class="mb-2 text-sm text-taupe-500">
 						{formatDate(post.date, 'MMMM do, yyyy')}
 					</p>
