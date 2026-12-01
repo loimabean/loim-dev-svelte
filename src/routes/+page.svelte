@@ -1,7 +1,9 @@
 <script lang="ts">
 	import favicon from '#lib/assets/favicon.svg';
 	import bluesky from '#lib/assets/bluesky.svg';
-	import mail from '#lib/assets/mail.svg';
+	import mail_light from '#lib/assets/mail-light.svg';
+	import mail_dark from '#lib/assets/mail-dark.svg';
+	import discord from '#lib/assets/discord.svg';
 	import linkedin from '#lib/assets/linkedin.svg';
 	import github_black from '#lib/assets/github-black.svg';
 	import github_white from '#lib/assets/github-white.svg';
@@ -57,9 +59,18 @@
 		)}
 		{@render link(
 			'mailto:liam@loim.dev',
-			{ src: mail, alt: 'ProtonMail logo' },
+			[
+				{ src: mail_dark, alt: 'Mail icon' },
+				{ src: mail_light, alt: 'Mail icon' }
+			],
 			'liam@loim.dev',
 			'email'
+		)}
+		{@render link(
+			'https://discord.com/users/225381656083562496',
+			{ src: discord, alt: 'Discord icon' },
+			'@loimabean',
+			'discord'
 		)}
 		{@render link(
 			'https://www.linkedin.com/in/liam-rust/',
