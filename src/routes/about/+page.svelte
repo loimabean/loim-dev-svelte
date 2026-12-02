@@ -52,23 +52,22 @@
 			Right™. i'm not one to do hacky workarounds unless it's the last resort. and even then, i keep
 			my eyes peeled for the true fix. coincidentally, my last name is Rust, and i enjoy the
 			programming language Rust.
-			<span role="note" class="text-taupe-500 dark:text-taupe-400"
-				>(no, this site is not written in Rust)</span
-			>
+			<span role="note" class="text-taupe-500 dark:text-taupe-400">
+				(no, this site is not written in Rust)
+			</span>
 		</p>
 		<h3>open source software</h3>
 		<p>
-			in particular, i am passionate about open source software. i use linux <a
-				href="https://fedoraproject.org/workstation/">(fedora workstation)</a
-			>
+			in particular, i am passionate about open source software. i use linux
+			<a href="https://fedoraproject.org/workstation/">(fedora workstation)</a>
 			on all of my devices, and prefer to use open source software when it is possible. i find it beautiful
 			just how much is shared to the world <em>for free</em> for the sole purpose of helping others. i
 			hope to be able to contribute to that as much as i can.
 		</p>
 		<p>
-			<a href="https://github.com/loimabean/loim-dev-svelte"
-				>this website is licensed under the AGPLv3!</a
-			>
+			<a href="https://github.com/loimabean/loim-dev-svelte">
+				this website is licensed under the AGPLv3!
+			</a>
 		</p>
 		<h3>music</h3>
 		<p>
@@ -138,8 +137,9 @@
 		<h3>more…</h3>
 		<p>
 			it's so hard to condense everything about myself to this about section. more will probably be
-			added as time goes on! and i'm sure more will also be on my <a href={resolve('blog')}>blog!</a
-			>
+			added as time goes on! and i'm sure more will also be on my <a href={resolve('blog')}>
+				blog!
+			</a>
 		</p>
 		<h2>what is this website?</h2>
 		<p>

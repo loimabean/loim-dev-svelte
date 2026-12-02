@@ -45,8 +45,10 @@
 				'relative z-10 block rounded-full px-3 py-2 whitespace-nowrap transition-all hover:text-amber-800 focus:text-amber-800 active:font-extrabold sm:px-4 dark:hover:text-amber-300 dark:focus:text-amber-300',
 				isActive && 'font-bold text-amber-700 dark:text-amber-400'
 			]}
-			href={link}>{label}</a
+			href={link}
 		>
+			{label}
+		</a>
 	</li>
 {/snippet}
 

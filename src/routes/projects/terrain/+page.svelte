@@ -29,8 +29,9 @@
 			<p>
 				This is a procedural terrain generator I built for <a
 					href="https://web.stevens.edu/catalog/archive/2024-2025/en/catalog/academic-catalog/courses/cs-computer-science/600/cs-677.html"
-					>CS 677: Parallel Programming for Many-Core Processors</a
-				>. The course was mainly focused on CUDA, but i chose to do a project using wpgu for a
+				>
+					CS 677: Parallel Programming for Many-Core Processors
+				</a>. The course was mainly focused on CUDA, but i chose to do a project using wpgu for a
 				couple of reasons:
 			</p>
 			<ol>
@@ -40,22 +41,22 @@
 			</ol>
 			<p>
 				This ended up being a really fun time, and I learned a lot about using GPUs at a lower
-				level, handling graphics and rendering pipelines, making a basic <a
-					href="https://www.egui.rs/">egui</a
-				> gui, handling state in a more complex Rust application, and about 3D rendering from scratch
-				(which was not taught in the course, I inflicted that upon myself!)
+				level, handling graphics and rendering pipelines, making a basic
+				<a href="https://www.egui.rs/">egui</a>
+				gui, handling state in a more complex Rust application, and about 3D rendering from scratch (which
+				was not taught in the course, I inflicted that upon myself!)
 			</p>
 			<p>
 				Thanks to the <a href="https://sotrh.github.io/learn-wgpu/">Learn Wgpu</a> tutorial for
 				helping me with getting a good baseline rendering project going, as well
-				<a href="https://github.com/GarrettGunnell/Godot-Terrain"
-					>Acerola's Godot Terrain Generator</a
-				> which was the inspiration for this project.
+				<a href="https://github.com/GarrettGunnell/Godot-Terrain">
+					Acerola's Godot Terrain Generator
+				</a> which was the inspiration for this project.
 			</p>
 			<p>
-				<a href="https://github.com/loimabean/terrain-gen"
-					>You can view the source code on GitHub here!</a
-				>
+				<a href="https://github.com/loimabean/terrain-gen">
+					You can view the source code on GitHub here!
+				</a>
 			</p>
 		</div>
 	</article>

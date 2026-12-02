@@ -18,5 +18,18 @@
 				</div>
 			</a>
 		</li>
+		<li>
+			<a href={resolve('/projects/png-of')} class="group flex card-link items-center gap-4">
+				<div>
+					<h2 class="card-heading">png-of</h2>
+					<p class="mt-2 text-taupe-500 dark:text-taupe-400">
+						a simple Discord bot with a single command that sends a single image
+					</p>
+				</div>
+			</a>
+		</li>
 	</ul>
+	<p class="mt-8 text-sm text-taupe-500 dark:text-taupe-400 w-full text-center">
+		note: this list is incomplete
+	</p>
 </main>
