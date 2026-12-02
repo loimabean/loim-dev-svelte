@@ -70,6 +70,7 @@
 
 <svelte:head>
 	<link rel="icon" href={favicon} />
+	<link rel="me" href="https://mastodon.world/@loimabean" />
 	<meta property="og:site_name" content="loim.dev" />
 	<meta property="og:type" content="website" />
 	<meta property="og:url" content="https://loim.dev/" />

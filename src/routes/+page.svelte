@@ -1,9 +1,10 @@
 <script lang="ts">
 	import favicon from '#lib/assets/favicon.svg';
-	import bluesky from '#lib/assets/bluesky.svg';
 	import mail_light from '#lib/assets/mail-light.svg';
 	import mail_dark from '#lib/assets/mail-dark.svg';
 	import discord from '#lib/assets/discord.svg';
+	import bluesky from '#lib/assets/bluesky.svg';
+	import mastodon from '#lib/assets/mastodon.svg';
 	import linkedin from '#lib/assets/linkedin.svg';
 	import github_black from '#lib/assets/github-black.svg';
 	import github_white from '#lib/assets/github-white.svg';
@@ -21,9 +22,9 @@
 	<img src={favicon} alt="an orange circle with a smiling hexagon-shaped face" class="my-4 h-56" />
 	<p class="text-center">welcome to my corner of the internet!</p>
 
-	<a href={resolve('/projects/terrain')} class="text-center link">
+	<a href={resolve('/projects/png-of')} class="text-center link">
 		<span class="font-bold">new:</span>
-		check out my webgpu procedural terrain generator!
+		png-of, a simple discord bot with only one command
 	</a>
 	<ul class="mt-4 w-full space-y-4">
 		{#snippet link(
@@ -52,12 +53,6 @@
 		{/snippet}
 
 		{@render link(
-			'https://bsky.app/profile/loim.dev',
-			{ src: bluesky, alt: 'BlueSky logo' },
-			'@loim.dev',
-			'bluesky'
-		)}
-		{@render link(
 			'mailto:liam@loim.dev',
 			[
 				{ src: mail_dark, alt: 'Mail icon' },
@@ -71,6 +66,18 @@
 			{ src: discord, alt: 'Discord icon' },
 			'@loimabean',
 			'discord'
+		)}
+		{@render link(
+			'https://bsky.app/profile/loim.dev',
+			{ src: bluesky, alt: 'BlueSky logo' },
+			'@loim.dev',
+			'bluesky'
+		)}
+		{@render link(
+			'https://mastodon.world/@loimabean',
+			{ src: mastodon, alt: 'Mastodon logo' },
+			'@loimabean@mastodon.world',
+			'mastodon'
 		)}
 		{@render link(
 			'https://www.linkedin.com/in/liam-rust/',
