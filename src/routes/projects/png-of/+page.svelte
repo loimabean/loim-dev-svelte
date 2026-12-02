@@ -1,6 +1,5 @@
 <script lang="ts">
 	import Metadata from '#lib/Metadata.svelte';
-	import example from './example.png';
 </script>
 
 <Metadata
@@ -19,7 +18,7 @@
 			<figure class="flex flex-col items-center">
 				<enhanced:img
 					class="rounded-xl w-sm"
-					src={example}
+					src="./example.png"
 					alt="a discord chat screenshot. the user 'loim' used the testosterone command. the 'png of testosterone vial' bot responds with an image of a testosterone vial"
 				/>
 				<figcaption>example</figcaption>
