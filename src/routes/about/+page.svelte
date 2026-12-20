@@ -12,7 +12,7 @@
 	<article class="prose text-justify hyphens-auto prose-taupe dark:prose-invert">
 		<h2>
 			i'm <strong class="text-amber-700 dark:text-amber-400">liam rust!</strong>
-			<span class="text-taupe-500 dark:text-taupe-400">(he/she/they)</span>
+			<span class="text-taupe-500 dark:text-taupe-400">(she/they)</span>
 		</h2>
 		<p>
 			i'm a {data.age} year old software engineer who recently graduated from Stevens Institute of Technology
