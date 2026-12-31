@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { formatDate } from 'date-fns';
+	import { formatPostDate } from '#lib/posts.js';
 	import Metadata from '#lib/Metadata.svelte';
 	import { resolve } from '$app/paths';
 
@@ -15,7 +15,7 @@
 		<header class="mb-4">
 			<h1 class="mb-2">{data.title}</h1>
 			<p class="text-md text-taupe-600 dark:text-taupe-400">{data.description}</p>
-			<p class="text-sm text-taupe-500">{formatDate(data.date, 'MMMM do, yyyy')}</p>
+			<p class="text-sm text-taupe-500">{formatPostDate(data.date)}</p>
 		</header>
 
 		<data.content />

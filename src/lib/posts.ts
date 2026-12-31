@@ -1,66 +1,60 @@
-import { parseISO } from 'date-fns';
-import path from 'path';
+import { formatDate, parseISO } from 'date-fns';
 import type { Component } from 'svelte';
 
-export type PostWithContent = {
+export type PostMetadata = {
 	title: string;
 	slug: string;
-	description: string;
-	date: Date;
-	published: boolean;
-	content: Component;
-};
-
-export type Post = Omit<PostWithContent, 'content'>;
-
-type PostFile = {
-	default: Component;
-	metadata: PostFileMetadata;
-};
-
-type PostFileMetadata = {
-	title: string;
 	description: string;
 	date: string;
 	published: boolean;
 };
 
-function processPost(file: PostFile, slug: string, withContent: true): PostWithContent;
-function processPost(file: PostFile, slug: string, withContent: false): Post;
-function processPost(file: PostFile, slug: string, withContent: boolean): Post | PostWithContent {
-	const post: Post = {
+export type Post = PostMetadata & {
+	content: Component;
+};
+
+type PostModule = {
+	default: Component;
+	metadata: Omit<PostMetadata, 'slug'>;
+};
+
+const postModules = import.meta.glob<PostModule>('./posts/*.md');
+
+function slugFromPath(filePath: string): string {
+	return filePath.slice('./posts/'.length, -'.md'.length);
+}
+
+export function formatPostDate(date: string): string {
+	return formatDate(parseISO(date), 'MMMM do, yyyy');
+}
+
+export async function getPost(slug: string): Promise<Post | null> {
+	const loadPost = postModules[`./posts/${slug}.md`];
+	if (!loadPost) {
+		return null;
+	}
+
+	const file = await loadPost();
+	return {
 		...file.metadata,
-		date: parseISO(file.metadata.date),
-		slug: slug
+		slug,
+		content: file.default
 	};
-	if (withContent) {
-		(post as PostWithContent).content = file.default;
-	}
-	return post;
 }
 
-export async function getPost(slug: string): Promise<PostWithContent> {
-	const post: PostFile = await import(`./posts/${slug}.md`);
+export async function getPosts(): Promise<PostMetadata[]> {
+	const loaded = await Promise.all(
+		Object.entries(postModules).map(async ([filePath, loadPost]) => {
+			const file = await loadPost();
+			if (!file?.metadata) return null;
+			return {
+				...file.metadata,
+				slug: slugFromPath(filePath)
+			};
+		})
+	);
 
-	return processPost(post, slug, true);
-}
-
-export async function getPosts(): Promise<Post[]> {
-	const posts: Post[] = [];
-
-	const paths = import.meta.glob<PostFile>('./posts/*.md', { eager: true });
-
-	for (const [filePath, file] of Object.entries(paths)) {
-		const slug = path.parse(filePath).name;
-		if (file && typeof file === 'object' && 'metadata' in file && slug) {
-			const post = processPost(file, slug, false);
-			if (post.published) {
-				posts.push(post);
-			}
-		}
-	}
-
-	posts.sort((first, second) => second.date.getTime() - first.date.getTime());
-
-	return posts;
+	return loaded
+		.filter((post): post is PostMetadata => post !== null && post.published)
+		.sort((first, second) => second.date.localeCompare(first.date));
 }

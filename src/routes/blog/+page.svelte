@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { formatDate } from 'date-fns';
+	import { formatPostDate } from '#lib/posts.js';
 	import Metadata from '#lib/Metadata.svelte';
 	import { resolve } from '$app/paths';
 
@@ -17,7 +17,7 @@
 			<li>
 				<a href={resolve(`blog/${post.slug}`)} class="group inline-block card-link">
 					<p class="mb-2 text-sm text-taupe-500">
-						{formatDate(post.date, 'MMMM do, yyyy')}
+						{formatPostDate(post.date)}
 					</p>
 					<h2 class="card-heading">
 						{post.title}

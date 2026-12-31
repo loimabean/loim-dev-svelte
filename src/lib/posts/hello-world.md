@@ -1,7 +1,7 @@
 ---
 title: hello, world!
 description: I have a blog now!
-date: '2026-04-16'
+date: 2026-04-16
 published: true
 ---
 
