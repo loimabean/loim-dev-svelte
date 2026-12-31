@@ -34,7 +34,7 @@
 			subtitle: string
 		)}
 			<li>
-				<!-- eslint-disable svelte/no-navigation-without-resolve -- we resolve before giving to the <a> href -->
+				<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- we resolve before giving to the <a> href -->
 				<a {href} class="group flex card-link items-center gap-4 overflow-hidden">
 					{#if Array.isArray(icon)}
 						<img src={icon[0].src} alt={icon[0].alt} class="hidden w-12 dark:block" />

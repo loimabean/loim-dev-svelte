@@ -1,6 +1,14 @@
 @import 'tailwindcss';
 @plugin '@tailwindcss/typography';
 @plugin '@tailwindcss/forms';
+@import '@fontsource-variable/lexend';
+
+:root {
+	font-family: 'Lexend Variable', sans-serif;
+	font-feature-settings:
+		'liga' 1,
+		'calt' 1;
+}
 
 @utility card-link {
 	@apply w-full rounded-2xl border-3 border-taupe-200 p-4 transition-all hover:bg-taupe-50 hover:shadow active:bg-taupe-50 active:shadow dark:border-taupe-800 hover:dark:bg-taupe-800 active:dark:bg-taupe-800;

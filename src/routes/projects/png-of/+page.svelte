@@ -16,6 +16,8 @@
 				command, will send a single attachment. preferably an image, hence the name "png of."
 			</p>
 			<figure class="flex flex-col items-center">
+				<!-- eslint-disable-next-line svelte/no-unused-svelte-ignore -- warning in generated code -->
+				<!-- svelte-ignore a11y_img_redundant_alt -- imageception! -->
 				<enhanced:img
 					class="rounded-xl w-sm"
 					src="./example.png"

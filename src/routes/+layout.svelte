@@ -1,6 +1,5 @@
 <script lang="ts">
 	import './layout.css';
-	import './fonts.css';
 	import favicon from '#lib/assets/favicon.svg';
 	import logo from '#lib/assets/loim-logo.webp';
 	import { page } from '$app/state';
@@ -30,8 +29,9 @@
 </script>
 
 {#snippet navlink(link: ResolvedPathname, label: string)}
-	{@const isActive =
-		page.url.pathname.startsWith(link) && (link !== '/' || page.url.pathname === '/')}
+	{const isActive = $derived(
+		page.url.pathname.startsWith(link) && (link !== '/' || page.url.pathname === '/')
+	)}
 	<li class="relative block">
 		{#if isActive}
 			<div
